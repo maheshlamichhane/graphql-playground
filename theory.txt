@@ -1,0 +1,28 @@
+What is GraphQL?
+-> GraphQL is a Query Language for APIs
+-> GraphQL is strongly typed
+-> Using the type system, the backend developers can expose the APIs and communicate how the
+data is structured.
+-> Using the type system, the clients have the flexibility to explore the API and reqeust
+specific data.
+-> GraphQL eliminates the Over-Fetching/Under-Fetching problems.
+
+Scalar Types
+int -> Integer
+float -> Float
+String -> String
+boolean -> Boolean
+ID -> Some unique ID.
+
+Collection Type
+-> [...] -> List<Integer>
+ex: [Int]
+
+Special Types
+Query -> GET
+Mutation -> POST/PUT/DELETE/PATCH
+Subscription -> SSE/WebSocket(for streaming)
+
+Schema
+-> Something like DB schema
+-> Schema defines the types, fields and the relationship among them.
